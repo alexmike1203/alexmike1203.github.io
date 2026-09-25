@@ -1,0 +1,220 @@
+img {
+  height: 100px;
+  display: inline-block;
+}
+
+#img-0 {
+  border: 5px solid rgb(12, 176, 94);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;         
+}
+
+#img-1 {
+  border: 5px solid rgb(206, 215, 156);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-2 {
+  border: 5px solid rgb(142, 141, 141);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-3 {
+  border: 5px solid rgb(46, 43, 188);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-4 {
+  border: 5px solid rgb(136, 130, 130);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-5 {
+  border: 5px solid rgb(175, 106, 153);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-6 {
+  border: 5px solid rgb(17, 215, 255);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-7 {
+  border: 5px solid rgb(101, 196, 102);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-8 {
+  border: 5px solid rgb(255, 0, 0);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-9 {
+  border: 5px solid rgb(91, 160, 210);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-10 {
+  border: 5px solid rgb(254, 149, 216);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-11 {
+  border: 5px solid rgb(75, 75, 35);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-12 {
+  border: 5px solid rgb(255, 135, 243);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-13 {
+  border: 5px solid rgb(132, 128, 128);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-14 {
+  border: 5px solid rgb(254, 169, 42);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-15 {
+  border: 5px solid rgb(5, 63, 2);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-16 {
+  border: 5px solid rgb(43, 0, 255);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-17 {
+  border: 5px solid rgb(72, 182, 255);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-18 {
+  border: 5px solid rgb(255, 255, 255);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-19 {
+  border: 5px solid rgb(44, 149, 74);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-20 {
+  border: 5px solid rgb(246, 255, 0);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-21 {
+  border: 5px solid rgb(204, 155, 155);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-22 {
+  border: 5px solid rgb(124, 2, 87);
+  height: 210px;
+  width: 110px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
+
+#img-23 {
+  border: 5px solid rgb(208, 174, 51);
+  height: 110px;
+  width: 210px;
+  object-fit: cover;
+  margin: 6px;               
+  border-radius: 15px;
+}
