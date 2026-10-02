@@ -1,0 +1,36 @@
+header{
+    background-color: #afafaf;
+    border-style: solid;
+    margin-right: 600px;
+    margin-left: 600px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+h2{
+    background-color: #d1d1d1;
+    border-style: solid;
+    margin-right: 600px;
+    margin-left: 600px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+h3{
+    background-color: #d1d1d1;
+    font-size: 28px;
+    border-style: solid;
+    margin-right: 550px;
+    margin-left: 550px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+p{
+    background-color: #d1d1d1;
+    border-style: solid;
+    text-align: center;
+    margin-right: 300px;
+    margin-left: 300px;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
