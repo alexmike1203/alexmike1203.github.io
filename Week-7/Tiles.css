@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  background: #000 url("tile.gif");
+}
+ 
+a { color: rgb(101, 22, 22); }
+ 
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 996px;
+}
+ 
+.grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  image-rendering: pixelated;
+}
+ 

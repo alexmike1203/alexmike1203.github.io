@@ -1,0 +1,50 @@
+.blackbox {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.box {
+    position: absolute;
+    width: 70px;
+    height: 40px;
+    background-color: #ff0000; 
+}
+
+.box1 {
+     top: 0; 
+     left: 115px; 
+}
+
+.box2 { 
+    top: 55px; 
+    left: 50px; 
+}
+
+.box3 {
+     top: 55px; 
+     left: 180px; 
+}
+
+.box4 {
+     top: 110px; 
+     left: 0; 
+}
+.box5 {
+     top: 110px; 
+     left: 230px; 
+}
+
+.box6 {
+     top: 165px; 
+     left: 50px; 
+}
+.box7 {
+     top: 165px; 
+     left: 180px; 
+}
+
+.box8 {
+     top: 220px; 
+     left: 115px; 
+}

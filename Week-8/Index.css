@@ -1,0 +1,50 @@
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+button {
+    display: block;
+    margin: 20px;
+    width: 200px;
+    height: 75px;
+    cursor: pointer;
+}
+
+
+button.btn-future {
+    background-color: aquamarine;
+    transition: background-color 0.5s;
+}
+
+button.btn-present .reveal {
+    display: block;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.4s, max-height 0.4s;
+}
+
+button.btn-past {
+    border-radius: 0;
+    transition-property: border-radius, transform;
+    transition-duration: 0.6s;
+    transition-timing-function: ease-in-out; 
+}
+
+
+button.btn-future:hover {
+    background-color: aqua;
+   background-color: aqua;
+    transition-delay: 1s;                    
+}
+
+button.btn-present:hover .reveal {
+    opacity: 1;
+    max-height: 32px;
+}
+
+button.btn-past:hover {
+    border-radius: 50px;
+    transform: scale(1.1);
+}

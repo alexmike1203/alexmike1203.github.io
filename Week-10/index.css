@@ -1,0 +1,31 @@
+body {
+    font-size: 14px;
+    background-color: lightgray;
+}
+
+.watch, .gesture, .flower {
+    display: none;
+}
+
+@media all and (max-width: 600px) {
+    body {
+        font-size: 24px;
+        background-color: lightblue;
+    }
+    .watch {
+        display: block;
+    }
+    .gesture {
+        display: block;
+    }
+}
+
+@media all and (min-width: 1200px) {
+    body {
+        font-size: 32px;
+        background-color: lightgreen;
+    }
+    .flower {
+        display: block;
+    }
+}

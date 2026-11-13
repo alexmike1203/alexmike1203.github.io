@@ -1,0 +1,95 @@
+:root {
+  --bg: #000;
+  --red: #e10600;
+  --white: #ffffff;
+  --text: #ff8a00;
+  box-sizing: border-box;
+  padding-top: (0px);
+  padding-bottom: (0px);
+}
+ 
+html {
+  height: 100%;
+  scroll-padding-top: (0px);
+}
+ 
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.35 "Courier New", Courier, monospace;
+  white-space: pre-wrap;
+}
+ 
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+ 
+.block {
+  margin: 0 0 56px;
+}
+ 
+.bar {
+  height: 14px;
+  background: var(--red);
+  margin: 0 0 10px;
+}
+ 
+.bar.w {
+  background: var(--white);
+  height: 6px;
+  margin-bottom: 18px;
+}
+ 
+.line {
+  margin: 0 0 22px;
+}
+ 
+.file {
+  border-left: 14px solid var(--red);
+  padding-left: 14px;
+}
+ 
+.host {
+  border-left: 14px solid var(--white);
+  padding-left: 14px;
+}
+ 
+.host span {
+  display: block;
+  margin-left: 28px;
+}
+ 
+.surgery {
+  display: inline-block;
+  border: 3px solid var(--white);
+  padding: 14px 120px 14px 14px;
+  margin-left: 36px;
+}
+ 
+
+ 
+.flag {
+  margin-left: 28px;
+}
+ 
+.end {
+  margin-left: 4px;
+  background: var(--red);
+  color: var(--text);
+  padding: 0 8px;
+  display: inline-block;
+}
+ 
+a {
+  color: var(--text);
+}
+ 
+@media (max-width: 480px) {
+  .surgery {
+    padding-right: 24px;
+    margin-left: 0;
+  }
+ 
