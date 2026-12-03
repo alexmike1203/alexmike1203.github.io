@@ -1,0 +1,143 @@
+:root {
+  --black: #0A0908;
+  --bordeaux: #49111C;
+  --smoke: #F2F4F3;
+  --taupe: #A9927D;
+  --cherry: #A4243B;
+
+  --font: "Agency FB", "Saira Extra Condensed", "Arial Narrow", sans-serif;
+  --title-font: "Bungee", Impact, sans-serif;
+
+  /* Map dot colors */
+  --dot-artist: #1E6BFF;     /* blue */
+  --dot-musician: #E0243B;   /* red */
+  --dot-actor: #2ECC71;      /* green */
+  --dot-athlete: #9B4DFF;    /* purple */
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--black);
+  overflow: hidden;   
+}
+
+
+body {
+  position: fixed;
+  inset: 12px;
+  margin: 0;
+  overflow-y: auto;
+  background: var(--black);
+  color: var(--smoke);
+  font-family: var(--font);
+  font-size: 1.35rem;
+  line-height: 1.35;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  box-shadow: 0 0 6px 2px #fff, 0 0 16px 4px rgba(255, 255, 255, 0.6);
+  scrollbar-width: thin;
+  scrollbar-color: var(--taupe) transparent;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-family: var(--title-font);
+  font-weight: 400;
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  line-height: 1.05;
+  text-shadow: 3px 3px 0 var(--cherry), 6px 6px 0 var(--bordeaux);
+}
+
+.intro {
+  max-width: 60ch;
+  margin: 1.5rem 0 0;
+  color: var(--taupe);
+  font-size: 1.5rem;
+}
+
+.map { position: relative; }
+.map img { display: block; width: 100%; }
+
+.dot {
+  --c: var(--dot-actor);
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--c);
+  border: 3px solid #fff;
+  box-shadow: 0 0 6px 2px var(--c), 0 0 14px 4px var(--c);
+  transition: transform 0.15s;
+}
+
+.dot-artist   { --c: var(--dot-artist); }
+.dot-musician { --c: var(--dot-musician); }
+.dot-athlete  { --c: var(--dot-athlete); }
+
+.dot:hover,
+.dot:focus-visible {
+  transform: translate(-50%, -50%) scale(1.35);
+  outline: none;
+  z-index: 2;
+}
+
+.dot::after {
+  content: attr(aria-label);
+  position: absolute;
+  left: 50%;
+  bottom: 150%;
+  transform: translateX(-50%) scale(0.75);
+  padding: 0.1rem 0.6rem;
+  white-space: nowrap;
+  font-size: 1.1rem;
+  color: var(--smoke);
+  background: var(--bordeaux);
+  border: 1px solid var(--taupe);
+  border-radius: 4px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+.dot:hover::after,
+.dot:focus-visible::after { opacity: 1; }
+
+.louisville  { left: 69.7%; top: 47.3%; }
+.pittsburgh  { left: 79.7%; top: 38.2%; }
+.baltimore   { left: 86.9%; top: 41.2%; }
+.trenton     { left: 89.2%; top: 35.8%; }
+.tupelo      { left: 65.1%; top: 63.8%; }
+.los-angeles { left: 7.7%; top: 57.0%; }
+.gary        { left: 66.8%; top: 36.0%; }
+.brooklyn    { left: 91.2%; top: 34.1%; }
+.minneapolis { left: 55.7%; top: 24.7%; }
+.new-york    { left: 90.1%; top: 31.6%; }
+.concord     { left: 3.1%; top: 39.1%; }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.legend .dot {
+  position: static;
+  transform: none;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}

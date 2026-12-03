@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: Georgia, serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 8px;
+  pointer-events: none;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  box-shadow:
+    0 0 6px 2px #fff,
+    0 0 16px 6px rgba(30, 107, 255, 0.8),
+    inset 0 0 6px 2px #fff,
+    inset 0 0 16px 6px rgba(30, 107, 255, 0.8);
+}
+
+a {
+  color: #fff;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 + h2 {
+  padding-left: 2.5em;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+.map {
+  position: relative;
+}
+
+.dot {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #1e6bff;
+  box-shadow: 0 0 6px 2px #fff, 0 0 16px 6px rgba(30, 107, 255, 0.8);
+}
+
+.new-york {
+  left: 92%;
+  top: 31.7%;
+}
+
+.los-angeles {
+  left: 13%;
+  top: 55.75%;
+}
+
+.chicago {
+  left: 67.68%;
+  top: 32.31%;
+}
+
+.gary {
+  left: 69.24%;
+  top: 34.35%;
+}
+
+.pittsburgh {
+  left: 81.74%;
+  top: 35.81%;
+}
+
+.minneapolis {
+  left: 58.59%;
+  top: 23.58%;
+}
